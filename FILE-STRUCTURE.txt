@@ -1,0 +1,20 @@
+calclocal_site/
+├── index.html
+├── scientific-calculator/index.html
+├── kg-to-lb/index.html
+├── savings-calculator/index.html
+├── number-base-converter/index.html
+├── about/index.html
+├── contact/index.html
+├── privacy-policy/index.html
+├── terms/index.html
+├── assets/
+│   ├── css/styles.css
+│   ├── js/main.js
+│   └── img/favicon.svg
+├── favicon.svg
+├── robots.txt
+├── sitemap.xml
+├── _headers
+├── _redirects
+└── README-DEPLOY.md
