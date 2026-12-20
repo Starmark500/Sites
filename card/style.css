@@ -1,0 +1,39 @@
+.img1 {
+    width: 200px;
+    height: fit-content;
+    border-radius: 20px;
+    
+
+}
+
+.sro {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    height: 50%;
+    border: 1px solid #777777;
+    color: aqua;
+    background: teal;
+    border-radius: 5px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 10px;
+    
+}
+
+.bl1 {
+    padding-left: 15%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: none;
+    border-radius: 20px;
+    padding-right: 10%;
+    font-size: large;
+    background: rgb(78, 181, 181);
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+
+
+
